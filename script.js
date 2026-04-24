@@ -67,6 +67,5 @@ function logout() {
   window.location.href = "login.html";
 }
 
-document.getElementById("menu-toggle").onclick = function () {
-  document.getElementById("nav").classList.toggle("active");
-};
+
+
